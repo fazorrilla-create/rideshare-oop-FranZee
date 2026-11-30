@@ -2,9 +2,9 @@ Ride-Sharing System
 
 Project Overview
 
-This repository contains a Python-based ride-sharing system developed through practical activities. It demonstrates Object-Oriented Programming (OOP) concepts through ride management, passenger accounts, driver accounts, fare calculation, and ride dispatching.
+-This repository contains a Python-based ride-sharing system developed through practical activities. It demonstrates Object-Oriented Programming (OOP) concepts through ride management, passenger accounts, driver accounts, fare calculation, and ride dispatching.
 
-The project is divided into two practical activities, each introducing and expanding the system’s functionality.
+-The project is divided into two practical activities, each introducing and expanding the system’s functionality.
 
 Practical Activities
 
