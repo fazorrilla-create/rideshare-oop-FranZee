@@ -17,4 +17,4 @@ class DriverAccount:
         self.__total_trips += 1
 
     def get_rating_info(self):
-        return f"Dreiver: {self.__rating:.2f}/5.0 | Total Trips: {self.__total_trips}"
+        return f"Driver: {self.__rating:.2f}/5.0 | Total Trips: {self.__total_trips}"
