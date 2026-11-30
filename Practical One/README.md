@@ -2,7 +2,7 @@ PRACTICAL 1: RIDE-SHARING ACCOUNT SYSTEM
 
 Project Description
 
-This project demonstrates Object-Oriented Programming (OOP) concepts through a simple ride-sharing account system. It includes a base Ride class, a DriverAccount class, and a PassengerAccount class.
+-This project demonstrates Object-Oriented Programming (OOP) concepts through a simple ride-sharing account system. It includes a base Ride class, a DriverAccount class, and a PassengerAccount class.
 
 Project Files
 
